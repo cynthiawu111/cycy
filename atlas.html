@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description"
+        content="Explore original illustrated field notes for Venice, Florence, Rome and Milan, filtered by mood.">
+    <meta name="theme-color" content="#172a2a">
+    <title>City Atlas — OFF/ROUTE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/site.js"></script>
+</head>
+
+<body id="top" data-page="atlas"><a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="site-header__inner wrap"><a class="brand" href="index.html" aria-label="Off Route, home"><span
+                    class="brand-mark" aria-hidden="true">✳</span><span>OFF<span
+                        class="brand-slash">/</span>ROUTE</span></a><button class="menu-toggle" aria-controls="site-nav"
+                aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+            <nav class="site-nav" id="site-nav" aria-label="Primary navigation"><a href="index.html" data-nav="home">The
+                    journal</a><a href="atlas.html" data-nav="atlas">City atlas</a><a href="about.html"
+                    data-nav="about">The project</a><a class="nav-pill" href="atlas.html#cards">Explore the cities <span
+                        aria-hidden="true">↗</span></a></nav>
+        </div>
+    </header>
+    <main id="main">
+        <section class="page-intro wrap">
+            <div>
+                <p class="eyebrow">THE CITY ATLAS · ISSUE 01</p>
+                <h1>Choose a mood.<br><em>Take the long way.</em></h1>
+            </div>
+            <p>Four cities in Italy, seen through the small details that make a place feel like itself. Filter by mood,
+                then save a few for your next imagined walk.</p>
+        </section>
+        <section class="atlas-toolbar wrap" id="cards" aria-label="Filter cities">
+            <div class="filter-group" role="group" aria-label="Choose a travel mood"><button class="filter is-active"
+                    data-filter="all" aria-pressed="true">All cities <span>04</span></button><button class="filter"
+                    data-filter="drift" aria-pressed="false">Slow days</button><button class="filter"
+                    data-filter="observe" aria-pressed="false">Art & design</button><button class="filter"
+                    data-filter="wander" aria-pressed="false">History & life</button></div>
+            <p class="results" id="results" aria-live="polite">Showing all four cities</p>
+        </section>
+        <section class="atlas-grid wrap" aria-label="City field notes">
+            <article class="atlas-card" id="venice" data-mood="drift">
+                <div class="atlas-card-image"><img src="images/venice.svg"
+                        alt="Original vector illustration of Venice, Italy" loading="lazy" width="840"
+                        height="620" /><span class="image-corner">01 / 04</span></div>
+                <div class="atlas-card-copy">
+                    <div class="atlas-card-meta"><span class="micro">SLOW & SCENIC</span><button class="save-btn"
+                            data-save="venice" aria-label="Save Venice to your shortlist" aria-pressed="false"><span
+                                class="save-icon" aria-hidden="true">＋</span> <span
+                                class="save-label">Save</span></button></div>
+                    <h2>Venice<span class="city-star" aria-hidden="true">✳</span></h2>
+                    <p>Leave the main route. Follow a narrow passage until it opens onto water. Listen for footsteps and
+                        small boats; the city rewards an unhurried afternoon.</p>
+                    <div class="note-line"><span class="micro">THE SMALL DETOUR</span>
+                        <p>Wander through quieter canals, pause by a small bridge, and watch the light change.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="atlas-card" id="florence" data-mood="observe">
+                <div class="atlas-card-image"><img src="images/florence.svg"
+                        alt="Original vector illustration of Florence, Italy" loading="lazy" width="840"
+                        height="620" /><span class="image-corner">02 / 04</span></div>
+                <div class="atlas-card-copy">
+                    <div class="atlas-card-meta"><span class="micro">ART & DETAIL</span><button class="save-btn"
+                            data-save="florence" aria-label="Save Florence to your shortlist" aria-pressed="false"><span
+                                class="save-icon" aria-hidden="true">＋</span> <span
+                                class="save-label">Save</span></button></div>
+                    <h2>Florence<span class="city-star" aria-hidden="true">✳</span></h2>
+                    <p>Look up. Stone façades, open squares, and the red cathedral dome create a conversation between
+                        craft and everyday life.</p>
+                    <div class="note-line"><span class="micro">THE SMALL DETOUR</span>
+                        <p>Notice a doorway, sketch a façade, and give yourself extra time for a museum.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="atlas-card" id="rome" data-mood="wander">
+                <div class="atlas-card-image"><img src="images/rome.svg"
+                        alt="Original vector illustration of Rome, Italy" loading="lazy" width="840"
+                        height="620" /><span class="image-corner">03 / 04</span></div>
+                <div class="atlas-card-copy">
+                    <div class="atlas-card-meta"><span class="micro">HISTORY & LIFE</span><button class="save-btn"
+                            data-save="rome" aria-label="Save Rome to your shortlist" aria-pressed="false"><span
+                                class="save-icon" aria-hidden="true">＋</span> <span
+                                class="save-label">Save</span></button></div>
+                    <h2>Rome<span class="city-star" aria-hidden="true">✳</span></h2>
+                    <p>Ancient streets, busy cafés, and layered neighborhoods coexist in one restless city. Here, the
+                        best detours often happen on the way somewhere else.</p>
+                    <div class="note-line"><span class="micro">THE SMALL DETOUR</span>
+                        <p>Walk from a lively piazza into a quiet side street and make room for a long lunch.</p>
+                    </div>
+                </div>
+            </article>
+            <article class="atlas-card" id="milan" data-mood="observe">
+                <div class="atlas-card-image"><img src="images/milan.svg"
+                        alt="Original vector illustration of Milan, Italy" loading="lazy" width="840"
+                        height="620" /><span class="image-corner">04 / 04</span></div>
+                <div class="atlas-card-copy">
+                    <div class="atlas-card-meta"><span class="micro">DESIGN & ENERGY</span><button class="save-btn"
+                            data-save="milan" aria-label="Save Milan to your shortlist" aria-pressed="false"><span
+                                class="save-icon" aria-hidden="true">＋</span> <span
+                                class="save-label">Save</span></button></div>
+                    <h2>Milan<span class="city-star" aria-hidden="true">✳</span></h2>
+                    <p>A city of contrasts: quiet courtyards, angular storefronts, old stone, and fresh ideas. A good
+                        place to explore how design shows up in ordinary moments.</p>
+                    <div class="note-line"><span class="micro">THE SMALL DETOUR</span>
+                        <p>Seek out architectural details, independent shops, and a moment of calm between stops.</p>
+                    </div>
+                </div>
+            </article>
+        </section>
+        <section class="shortlist-section">
+            <div class="wrap shortlist-inner">
+                <div>
+                    <p class="eyebrow">A LITTLE LIST OF POSSIBILITIES</p>
+                    <h2>Your saved <em>stops.</em></h2>
+                    <p>Build a small collection of cities that match your mood. Your choices stay in this browser;
+                        nothing is sent anywhere.</p>
+                </div>
+                <div class="shortlist-panel"><span class="micro">YOUR SHORTLIST <span id="saved-count">00</span></span>
+                    <ul id="shortlist" aria-live="polite">
+                        <li class="empty-state">No cities saved yet. Tap + Save on a city.</li>
+                    </ul><button id="clear-saved" class="text-link clear-btn" type="button">Clear my list <span
+                            aria-hidden="true">↗</span></button>
+                </div>
+            </div>
+        </section>
+        <section class="end-note wrap">
+            <p class="eyebrow">POSTSCRIPT</p>
+            <p>There is no right way to travel. These are prompts to notice more, not instructions to see everything.
+            </p>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-top">
+            <div><a class="brand brand--footer" href="index.html"><span class="brand-mark"
+                        aria-hidden="true">✳</span><span>OFF<span class="brand-slash">/</span>ROUTE</span></a>
+                <p>Small observations. Long walks. Better questions.</p>
+            </div>
+            <div class="footer-links"><a href="index.html">Journal</a><a href="atlas.html">Atlas</a><a
+                    href="about.html">Project</a></div>
+        </div>
+        <div class="wrap footer-bottom"><span>© 2026 OFF/ROUTE · An original editorial web project</span><a
+                href="#top">Back to top ↑</a></div>
+    </footer>
+</body>
+
+</html>

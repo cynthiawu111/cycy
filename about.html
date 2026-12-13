@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="description"
+        content="Discover the original art direction, design choices, and philosophy behind OFF/ROUTE.">
+    <meta name="theme-color" content="#172a2a">
+    <title>The Project — OFF/ROUTE</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/site.js"></script>
+</head>
+
+<body id="top" data-page="about"><a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header">
+        <div class="site-header__inner wrap"><a class="brand" href="index.html" aria-label="Off Route, home"><span
+                    class="brand-mark" aria-hidden="true">✳</span><span>OFF<span
+                        class="brand-slash">/</span>ROUTE</span></a><button class="menu-toggle" aria-controls="site-nav"
+                aria-expanded="false" aria-label="Open navigation"><span></span><span></span></button>
+            <nav class="site-nav" id="site-nav" aria-label="Primary navigation"><a href="index.html" data-nav="home">The
+                    journal</a><a href="atlas.html" data-nav="atlas">City atlas</a><a href="about.html"
+                    data-nav="about">The project</a><a class="nav-pill" href="atlas.html#cards">Explore the cities <span
+                        aria-hidden="true">↗</span></a></nav>
+        </div>
+    </header>
+    <main id="main">
+        <section class="about-hero wrap">
+            <p class="eyebrow">THE MAKING OF OFF/ROUTE</p>
+            <h1>A travel journal.<br><em>And a design experiment.</em></h1>
+            <p class="big-lead">A small editorial website about paying attention. Built to make travel inspiration feel
+                less like a checklist and more like turning the pages of a thoughtful magazine.</p>
+        </section>
+        <section class="about-split wrap">
+            <div class="poster">
+                <div class="poster-top"><span>FIELD NOTES / 001</span><span>ITALY, IN COLOR</span></div>
+                <div class="poster-art"><img src="images/rome.svg"
+                        alt="Original editorial illustration of Rome in warm terracotta" width="840" height="620" />
+                </div>
+                <div class="poster-bottom"><span>LOOK CLOSER.</span><span>GO SLOWER. ↗</span></div>
+            </div>
+            <div class="about-body">
+                <p class="eyebrow">01 / THE CONCEPT</p>
+                <h2>Designed for<br><em>the in-between.</em></h2>
+                <p>OFF/ROUTE is a prototype for curious travelers who enjoy architecture, small streets, visual culture,
+                    and a slower pace. Instead of ranking attractions or promising the perfect itinerary, it offers
+                    short city portraits and room for personal discovery.</p>
+                <p>Each illustration is original vector artwork made for this site. The imagery uses a shared palette
+                    but gives every place its own atmosphere.</p>
+                <p class="eyebrow eyebrow-spaced">02 / THE DESIGN SYSTEM</p>
+                <h3>Four colors, one point of view.</h3>
+                <div class="swatches" aria-label="Project colors">
+                    <div><span class="swatch" style="background:#172a2a"></span><small>Deep ink<br>#172A2A</small></div>
+                    <div><span class="swatch" style="background:#f5f1e9"></span><small>Paper<br>#F5F1E9</small></div>
+                    <div><span class="swatch" style="background:#bb654c"></span><small>Terracotta<br>#BB654C</small>
+                    </div>
+                    <div><span class="swatch" style="background:#bfcbc1"></span><small>Soft sage<br>#BFCBC1</small>
+                    </div>
+                </div>
+                <p>Large serif headlines create an editorial rhythm, while a clean sans-serif keeps navigation and
+                    reading comfortable. Flexible grids reshape the layouts from desktop to mobile.</p>
+            </div>
+        </section>
+        <section class="values wrap">
+            <div class="values-heading">
+                <p class="eyebrow">03 / THE PRINCIPLES</p>
+                <h2>What matters <em>here.</em></h2>
+            </div>
+            <div class="value-grid">
+                <div><span>01</span>
+                    <h3>Curiosity over speed.</h3>
+                    <p>Encourage visitors to notice, not rush.</p>
+                </div>
+                <div><span>02</span>
+                    <h3>Illustration with purpose.</h3>
+                    <p>Build a visual identity without generic stock photography.</p>
+                </div>
+                <div><span>03</span>
+                    <h3>Accessible by design.</h3>
+                    <p>Readable text, keyboard-friendly controls, and responsive layouts.</p>
+                </div>
+            </div>
+        </section>
+        <section class="note-maker">
+            <div class="wrap note-layout">
+                <div>
+                    <p class="eyebrow">A SMALL INTERACTION</p>
+                    <h2>Write a note<br><em>to your future self.</em></h2>
+                    <p>What would you like to notice on your next trip? Make a little postcard below. It stays on your
+                        screen and is not submitted to a server.</p>
+                </div>
+                <div class="note-form-wrap">
+                    <form id="note-form"><label for="note-text">YOUR TRAVEL REMINDER</label><textarea id="note-text"
+                            maxlength="160" rows="4"
+                            placeholder="Look up more often. Take the side street. Stay for one more coffee…"
+                            required></textarea>
+                        <div class="note-actions"><span id="char-count">0 / 160 characters</span><button
+                                class="btn btn-dark" type="submit">Make my postcard <span
+                                    aria-hidden="true">↗</span></button></div>
+                    </form>
+                    <div class="postcard" id="postcard" hidden tabindex="-1"><span class="micro">A NOTE FOR THE
+                            ROAD</span>
+                        <p id="postcard-text"></p><span class="micro">OFF/ROUTE · MADE JUST FOR YOU</span><button
+                            type="button" class="text-link" id="reset-note">Write another note ↗</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="site-footer">
+        <div class="wrap footer-top">
+            <div><a class="brand brand--footer" href="index.html"><span class="brand-mark"
+                        aria-hidden="true">✳</span><span>OFF<span class="brand-slash">/</span>ROUTE</span></a>
+                <p>Small observations. Long walks. Better questions.</p>
+            </div>
+            <div class="footer-links"><a href="index.html">Journal</a><a href="atlas.html">Atlas</a><a
+                    href="about.html">Project</a></div>
+        </div>
+        <div class="wrap footer-bottom"><span>© 2026 OFF/ROUTE · An original editorial web project</span><a
+                href="#top">Back to top ↑</a></div>
+    </footer>
+</body>
+
+</html>
